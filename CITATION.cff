@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper it implements."
+title: "handoff-receipt"
+authors:
+  - name: "manuelpaulo"
+repository-code: "https://github.com/manuelpaulo/handoff-receipt"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Who Said That? Identity and Intent in Coding-Agent Handoffs"
+  authors:
+    - family-names: Salomon
+      given-names: Shayell Aharon
+    - family-names: Israel
+      given-names: Noam
+  journal: "arXiv preprint arXiv:2612.13980"
+  year: 2026
+  url: "https://arxiv.org/abs/2612.13980"

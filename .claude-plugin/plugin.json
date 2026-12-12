@@ -1,0 +1,21 @@
+{
+  "name": "handoff-receipt",
+  "version": "0.1.0",
+  "description": "Subagent reports that say what was actually done. When a Claude Code subagent finishes, a hook builds a receipt from its session record (where it ran, each command and outcome, files changed, permission blocks) and has the report end with it, flagging predictions presented as results. Implements arXiv:2612.13980.",
+  "author": {
+    "name": "manuelpaulo"
+  },
+  "homepage": "https://github.com/manuelpaulo/handoff-receipt",
+  "repository": "https://github.com/manuelpaulo/handoff-receipt",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "hooks",
+    "subagents",
+    "multi-agent",
+    "handoff",
+    "coding-agents",
+    "agent-skills"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

@@ -1,0 +1,6 @@
+{
+  "description": "handoff-receipt: subagent reports end with a receipt built from the session record (arXiv:2612.13980)",
+  "hooks": {
+    "SubagentStop": [ { "hooks": [ { "type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/handoff_receipt.py\"", "timeout": 15 } ] } ]
+  }
+}
