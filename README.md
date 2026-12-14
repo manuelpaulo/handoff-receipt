@@ -6,6 +6,34 @@
 
 **Subagent reports that say what was actually done: where it ran, what ran, what was blocked, and what is only a prediction.**
 
+## In plain words
+
+**The problem.** AI assistants can hand jobs to helper assistants and then
+pass on what the helpers reported. The paper followed such handoffs and
+found reports answering the wrong question, commands run in the wrong
+place, and replies that never happened.
+
+**Why it matters.** You only see the final message. If a helper said "the
+test passed" but never actually ran it, the claim travels upward as if it
+were fact.
+
+**What this repo does.** When a helper finishes, it builds a receipt from the
+helper's real record: where it worked, which commands ran and how they ended,
+what was blocked, which files changed. The receipt is attached to the
+report, and if the report describes results but nothing was run, it says so:
+those are predictions, not results.
+
+**What we saw.** In one case the helper was not allowed to run anything, and
+the receipt showed exactly that. In our small test Claude Haiku was already
+careful and said "not verified" on its own; the receipt added the proof of
+why.
+
+**Who it is for.** People who use Claude Code with helper agents
+(subagents) and want to know what was really done. It does not change what
+the helpers do; it records it.
+
+## For developers
+
 *Who Said That? Identity and Intent in Coding-Agent Handoffs* (Salomon and
 Israel, [arXiv:2612.13980](https://arxiv.org/abs/2612.13980)) followed 12
 Claude Code handoffs from delivery to action:
